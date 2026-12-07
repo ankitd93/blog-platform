@@ -22,12 +22,13 @@ Status: ⬜ not started · 🟡 in progress · ✅ done
 **Goal:** a clean, empty-but-working project on the latest stack, safely on GitHub.
 - [x] Decide the stack (ADRs 004–007): Java 25 (Temurin), Spring Boot 4.x latest stable, PostgreSQL, Maven
 - [x] Install JDK 25 and point `JAVA_HOME` to it
-- [ ] Create the `blog-platform` repository and folder structure
-- [ ] Git for Windows installed, `git init`
+- [x] Create the `blog-platform` repository and folder structure
+- [x] Git for Windows installed, `git init`
 - [ ] Generate `blog-api` from start.spring.io with only the dependencies we need now
-- [ ] `.gitignore` and environment-based config from the very first commit
-- [ ] README: what the project is, plus the story of v1
-- [ ] First commit and push to GitHub
+- [x] `.gitignore` and `.gitattributes` from the very first commit
+- [ ] Environment-based config in `blog-api` from its first commit
+- [x] README: what the project is, plus the story of v1
+- [x] First commit and push to GitHub
 
 **Concepts:** Git history is permanent · twelve-factor config · choosing dependencies deliberately
 
