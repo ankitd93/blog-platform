@@ -1,0 +1,27 @@
+# =============================================================
+# blog-platform — line endings and file types for the whole repo.
+# This file overrides each machine's own core.autocrlf setting,
+# so Windows, Docker and CI all see the same bytes.
+# =============================================================
+
+# Default: Git decides if a file is text, and stores text with LF
+# (in the repo AND in the working folder).
+* text=auto eol=lf
+
+# Windows-only scripts need CRLF (mvnw.cmd comes with the Maven Wrapper)
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Unix scripts must always be LF (mvnw, Docker entrypoints)
+*.sh  text eol=lf
+mvnw  text eol=lf
+
+# Binary files: never convert them and never try to diff them
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.jar  binary
+*.pdf  binary
